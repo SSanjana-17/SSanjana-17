@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I am an engineering student with a strong foundation in AI/ML and computer vision, currently working on the Samsung PRISM project on 3D reconstructive vision for indoor environments. My work reflects a deep interest in building intelligent, real-world systems grounded in solid engineering principles. Alongside engineering, I am involved in entrepreneurship in the finance domain, where I apply analytical thinking and first-principles reasoning to solve practical problems. I value clarity, depth, and disciplined execution, and I aim to build systems—technical and organizational—that are resilient and impactful.
 
 
